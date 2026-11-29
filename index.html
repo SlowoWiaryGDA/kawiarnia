@@ -49,15 +49,17 @@ select:focus{border-color:#374151;box-shadow:0 0 0 3px rgba(55,65,81,.10)}
       <label class="label">Wybierz kwotę darowizny (PLN)</label>
 
       <div class="amounts">
-        <a href="https://secure.tpay.com/?h=5b9e878b8663a4f1d332d045e14f3dbd5e75921f">5 zł</a>
-        <a href="https://secure.tpay.com/?h=6b9654c62e796b8d2ccc1b5a8d1b57b15e079f88">6 zł</a>
-        <a href="https://secure.tpay.com/?h=8fd5185e5de35b514afc94558eb878f9e5abcd57">7 zł</a>
-        <a href="https://secure.tpay.com/?h=6e244b7a531054e21e9c8cd71177eeb27d250cfc">8 zł</a>
+        <a href="https://secure.tpay.com/?h=1d930cbc0b91c6354dfb514bde563db98a57ea21">3 zł</a>
+        <a href="https://secure.tpay.com/?h=48e4792f36d0debaaf25a54c3416e148fa180d14">4 zł</a>
+        <a href="https://secure.tpay.com/?h=785a08d1657b233c4c3f5df3e7bea694ef5a0754">5 zł</a>
+        <a href="https://secure.tpay.com/?h=99720f6284a2582f0c9d447c564a731c6f726c29">6 zł</a>
       </div>
 
       <div class="dropdown-wrap">
         <select id="amountSelect">
           <option value="" selected disabled>Wybierz sumę</option>
+          <option value="7">7 zł</option>
+          <option value="8">8 zł</option>
           <option value="9">9 zł</option>
           <option value="10">10 zł</option>
           <option value="11">11 zł</option>
@@ -104,38 +106,40 @@ select:focus{border-color:#374151;box-shadow:0 0 0 3px rgba(55,65,81,.10)}
 
 <script>
   const paymentLinks = {
-    9:  "https://secure.tpay.com/?h=f21d8771bb322820f55ba8300933fa39a527c527",
-    10:  "https://secure.tpay.com/?h=5b9e878b8663a4f1d332d045e14f3dbd5e75921f",
-    11:  "https://secure.tpay.com/?h=311c2d57ab70cc0c5c29a5018e8f27a74aa180f7",
-    12:  "https://secure.tpay.com/?h=d9daed0c95e0605921e7b5731ace2ce9d7d0b79a",
-    13:  "https://secure.tpay.com/?h=6b9654c62e796b8d2ccc1b5a8d1b57b15e079f88",
-    14:  "https://secure.tpay.com/?h=386fb22b79a76aa874345997c997f4489da23cb7",
-    15:  "https://secure.tpay.com/?h=b1a1cbf9ff0d567f8bb61f93fc2dc7f1c76d8bed",
-    16:  "https://secure.tpay.com/?h=0d30cd2cbd2c0ff5af69b7402f587bc8ad5c6945",
-    17:  "https://secure.tpay.com/?h=819b34231be9b164efeb0a9bad6bf95e26c4eca0",
-    18: "https://secure.tpay.com/?h=8fd5185e5de35b514afc94558eb878f9e5abcd57",
-    19: "https://secure.tpay.com/?h=63826c6a895e451398880cc4823bddd59409fe9c",
-    20: "https://secure.tpay.com/?h=2ccfd02a2adbd8aa664f6aa49d8240ef2ae63bbc",
-    21: "https://secure.tpay.com/?h=9560212288c3f79a154279ce6cef46a2b270a0d5",
-    22: "https://secure.tpay.com/?h=ce38f5988d82cb4f15cdee0ffdacfd6c1e2e0835",
-    23: "https://secure.tpay.com/?h=a4178ce58e74bcb53d7fd91ff64680287571cc32",
-    24: "https://secure.tpay.com/?h=6e244b7a531054e21e9c8cd71177eeb27d250cfc",
-    25: "https://secure.tpay.com/?h=548c8bb1783b0ca9215fe9adc9970b926c69b872",
-    26: "https://secure.tpay.com/?h=d0d038512bbe3d3a431b811d441a65d611c11a56",
-    27: "https://secure.tpay.com/?h=be302485e57aef34e6fcaac4afbcb6191b018b4a",
-    28: "https://secure.tpay.com/?h=be302485e57aef34e6fcaac4afbcb6191b018b4a",
-    29: "https://secure.tpay.com/?h=be302485e57aef34e6fcaac4afbcb6191b018b4a",
-    30: "https://secure.tpay.com/?h=be302485e57aef34e6fcaac4afbcb6191b018b4a",
-    31: "https://secure.tpay.com/?h=be302485e57aef34e6fcaac4afbcb6191b018b4a",
-    32: "https://secure.tpay.com/?h=be302485e57aef34e6fcaac4afbcb6191b018b4a", 
-    33: "https://secure.tpay.com/?h=be302485e57aef34e6fcaac4afbcb6191b018b4a",
-    34: "https://secure.tpay.com/?h=be302485e57aef34e6fcaac4afbcb6191b018b4a",
-    35: "https://secure.tpay.com/?h=be302485e57aef34e6fcaac4afbcb6191b018b4a",
-    36: "https://secure.tpay.com/?h=be302485e57aef34e6fcaac4afbcb6191b018b4a",
-    37: "https://secure.tpay.com/?h=be302485e57aef34e6fcaac4afbcb6191b018b4a", 
-    38: "https://secure.tpay.com/?h=be302485e57aef34e6fcaac4afbcb6191b018b4a",
-    39: "https://secure.tpay.com/?h=be302485e57aef34e6fcaac4afbcb6191b018b4a",
-    40: "https://secure.tpay.com/?h=cfd77c44c088f570afd39f7be34cc5c5f31531e5"
+    7:  "https://secure.1bb322820f55ba8300933fa39a527c527",
+    8:  "https://secure322820f55ba8300933fa39a527c527",
+    9:  "https://secureb322820f55ba8300933fa39a527c527",
+    10:  "https://secure3a4f1d332d045e14f3dbd5e75921f",
+    11:  "https://secure70cc0c5c29a5018e8f27a74aa180f7",
+    12:  "https://securee0605921e7b5731ace2ce9d7d0b79a",
+    13:  "https://secure96b8d2ccc1b5a8d1b57b15e079f88",
+    14:  "https://securea76aa874345997c997f4489da23cb7",
+    15:  "https://secure67f8bb61f93fc2dc7f1c76d8bed",
+    16:  "https://secure2c0ff5af69b7402f587bc8ad5c6945",
+    17:  "https://secure.164efeb0a9bad6bf95e26c4eca0",
+    18: "https://secure.t5b514afc94558eb878f9e5abcd57",
+    19: "https://secure398880cc4823bddd59409fe9c",
+    20: "https://secure.bd8aa664f6aa49d8240ef2ae63bbc",
+    21: "https://secure.f79a154279ce6cef46a2b270a0d5",
+    22: "https://secure.f15cdee0ffdacfd6c1e2e0835",
+    23: "https://secure.b53d7fd91ff64680287571cc32",
+    24: "https://secure.21e9c8cd71177eeb27d250cfc",
+    25: "https://secure.ca9215fe9adc9970b926c69b872",
+    26: "https://secure.a431b811d441a65d611c11a56",
+    27: "https://secure.f34e6fcaac4afbcb6191b018b4a",
+    28: "https://secure.ef34e6fcaac4afbcb6191b018b4a",
+    29: "https://secure.34e6fcaac4afbcb6191b018b4a",
+    30: "https://secure.4e6fcaac4afbcb6191b018b4a",
+    31: "https://securee6fcaac4afbcb6191b018b4a",
+    32: "https://secure.caac4afbcb6191b018b4a", 
+    33: "https://secure.6fcaac4afbcb6191b018b4a",
+    34: "https://secure.4e6fcaac4afbcb6191b018b4a",
+    35: "https://secure.4e6fcaac4afbcb6191b018b4a",
+    36: "https://secure.4e6fcaac4afbcb6191b018b4a",
+    37: "https://secure.34e6fcaac4afbcb6191b018b4a", 
+    38: "https://secure.34e6fcaac4afbcb6191b018b4a",
+    39: "https://secure.fcaac4afbcb6191b018b4a",
+    40: "https://secure.8f570afd39f7be34cc5c5f31531e5"
   };
 
   const select = document.getElementById("amountSelect");
